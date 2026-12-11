@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **The First Berserker Khazan Trainer** for Windows.
-
-<p align="center">
-  <a href="https://khazantrainer.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-The%20First%20Berserker%20Khazan%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download The First Berserker Khazan Trainer">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Khazan Trainer** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[khazantrainer.agikol.xyz](https://khazantrainer.agikol.xyz/)** |
-| **Full URL** | `https://khazantrainer.agikol.xyz/` |
+| **Direct link** | **[Link](https://khazantrainer.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — khazantrainer.agikol.xyz](https://khazantrainer.agikol.xyz/)** (link above)
+1. Open **[Install](https://khazantrainer.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://khazantrainer.agikol.xyz/"><strong>⬇ Download The First Berserker Khazan Trainer now</strong></a></p>
-
----
 
 ## About The First Berserker Khazan Trainer
 
